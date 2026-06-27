@@ -242,7 +242,7 @@
       line-height: 1.2;
     }
     .nav-logo-name {
-      font-size: 1.05rem;
+      font-size: clamp(0.78rem, 3vw, 1.05rem);
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.04em;
@@ -252,14 +252,14 @@
       color: var(--accent);
     }
     .nav-logo-tagline {
-      font-size: 0.62rem;
+      font-size: clamp(0.55rem, 2vw, 0.62rem);
       font-weight: 400;
       color: rgba(255,255,255,0.5);
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
     }
-    @media (max-width: 400px) {
-      .nav-logo-text { display: none; }
+    @media (max-width: 360px) {
+      .nav-logo-tagline { display: none; }
     }
 
     /* Desktop nav links */
@@ -1363,9 +1363,9 @@
         <h2 class="sec-title ar">خدمات إنشائية متكاملة</h2>
         <div class="services-grid">
           <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🏗️</div><h3 class="en">Concrete Structural Works</h3><h3 class="ar">أعمال الهيكل الخرساني</h3><p class="en">Foundation, framing, and full concrete structural execution for residential, institutional, and commercial buildings.</p><p class="ar">تأسيس وتهيكل الخرسانة للمباني السكنية والحكومية والتجارية.</p></article>
-          <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">​🖌️ ​🧱</div><h3 class="en">Finishing Works</h3><h3 class="ar">أعمال التشطيبات</h3><p class="en">Interior and exterior finishing including tiling, plastering, ceramic works, and premium surface treatments.</p><p class="ar">التشطيبات الداخلية والخارجية شاملة البلاط والجص والسيراميك.</p></article>
+          <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🪟</div><h3 class="en">Finishing Works</h3><h3 class="ar">أعمال التشطيبات</h3><p class="en">Interior and exterior finishing including tiling, plastering, ceramic works, and premium surface treatments.</p><p class="ar">التشطيبات الداخلية والخارجية شاملة البلاط والجص والسيراميك.</p></article>
           <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">⚡</div><h3 class="en">Electrical Works</h3><h3 class="ar">أعمال الكهرباء</h3><p class="en">Complete electrical installations, wiring, panels, and power distribution for residential and commercial projects.</p><p class="ar">تمديدات كهربائية شاملة، توزيع طاقة، وأعمال ألواح للمشاريع السكنية والتجارية.</p></article>
-          <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🏛️📐</div><h3 class="en">Wood, Marble &amp; Aluminum</h3><h3 class="ar">أعمال الخشب والرخام والألمنيوم</h3><p class="en">Precision carpentry, marble installation, and aluminum fabrication for high-end interiors and architectural elements.</p><p class="ar">نجارة دقيقة، تركيب رخام، وأعمال ألمنيوم للديكورات الراقية.</p></article>
+          <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🪵</div><h3 class="en">Wood, Marble &amp; Aluminum</h3><h3 class="ar">أعمال الخشب والرخام والألمنيوم</h3><p class="en">Precision carpentry, marble installation, and aluminum fabrication for high-end interiors and architectural elements.</p><p class="ar">نجارة دقيقة، تركيب رخام، وأعمال ألمنيوم للديكورات الراقية.</p></article>
           <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🔧</div><h3 class="en">Mechanical Works</h3><h3 class="ar">أعمال الميكانيك</h3><p class="en">Plumbing, water supply systems, HVAC, and full MEP coordination for complex construction projects.</p><p class="ar">سباكة، تغذية مياه، تكييف، وتنسيق كامل للأعمال الكهروميكانيكية.</p></article>
           <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🛠️</div><h3 class="en">Maintenance Works</h3><h3 class="ar">أعمال الصيانة</h3><p class="en">Ongoing maintenance services for buildings and facilities ensuring long-term performance and continuity.</p><p class="ar">خدمات صيانة مستمرة للمباني والمنشآت لضمان الأداء طويل الأمد.</p></article>
           <article class="svc-card"><div class="svc-dot" aria-hidden="true"></div><div class="svc-icon" aria-hidden="true">🚧</div><h3 class="en">Earthworks &amp; Heavy Equipment</h3><h3 class="ar">الأعمال الترابية والمعدات الثقيلة</h3><p class="en">Site preparation, compaction, excavation, and heavy equipment rental for major projects.</p><p class="ar">تجهيز المواقع، حفر، دمك، وتأجير المعدات الثقيلة للمشاريع الكبرى.</p></article>
